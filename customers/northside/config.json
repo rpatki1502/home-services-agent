@@ -1,0 +1,35 @@
+{
+  "business": {
+    "name": "Northside Plumbing & Heating",
+    "note": "A fictional business. This file is what discovery with a real customer produces.",
+    "timezone": "America/New_York",
+    "phone": "555-0142"
+  },
+  "hours": [
+    { "days": [1, 2, 3, 4, 5], "open": "08:00", "close": "18:00" },
+    { "days": [6], "open": "09:00", "close": "14:00" }
+  ],
+  "serviceArea": {
+    "zips": ["01201", "01202", "01203", "01225", "01226", "01235", "01240"]
+  },
+  "services": [
+    { "code": "drain-clog", "name": "Clogged drain", "minutes": 60, "priceMin": 129, "priceMax": 249, "skill": "plumbing" },
+    { "code": "leak-repair", "name": "Leak repair", "minutes": 90, "priceMin": 149, "priceMax": 399, "skill": "plumbing" },
+    { "code": "water-heater-repair", "name": "Water heater repair", "minutes": 120, "priceMin": 189, "priceMax": 589, "skill": "plumbing" },
+    { "code": "furnace-repair", "name": "Furnace repair", "minutes": 120, "priceMin": 199, "priceMax": 649, "skill": "hvac" },
+    { "code": "ac-tuneup", "name": "AC tune-up", "minutes": 60, "priceMin": 99, "priceMax": 149, "skill": "hvac" }
+  ],
+  "technicians": [
+    { "name": "Dana", "skills": ["plumbing"] },
+    { "name": "Luis", "skills": ["plumbing", "hvac"] },
+    { "name": "Priya", "skills": ["hvac"] }
+  ],
+  "booking": { "minLeadHours": 2, "maxDaysAhead": 30, "slotStepMinutes": 60 },
+  "emergency": { "callbackMinutes": 15, "afterHoursFee": 99 },
+  "policies": {
+    "cancellation": "Free to cancel or reschedule up to 24 hours before the visit; later changes cost $49.",
+    "payment": "Card or check after the work is done. The technician confirms the final price before starting.",
+    "warranty": "Labour is guaranteed for 90 days."
+  },
+  "handoff": ["refunds", "damage or injury claims", "complaints about a technician", "anything legal"]
+}
